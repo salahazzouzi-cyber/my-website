@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>SALEN — إصنع نفسك بنفسك</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { margin:0; font-family:Arial,sans-serif; background:#000; color:#d4af37; text-align:center; }
+    header { padding:40px 15px; border-bottom:1px solid #d4af37; }
+    button { margin:5px; padding:8px 14px; background:transparent; color:#d4af37; border:1px solid #d4af37; cursor:pointer; }
+    section { padding:25px 15px; }
+    footer { padding:15px; font-size:14px; border-top:1px solid #d4af37; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SALEN</h1>
+  <p id="slogan">إصنع نفسك بنفسك</p>
+  <button onclick="setLang('ar')">AR</button>
+  <button onclick="setLang('en')">EN</button>
+</header>
+
+<section>
+  <h2 id="title1">التحفيز</h2>
+  <p id="text1">ابدأ من نفسك، لا تنتظر أحدًا.</p>
+</section>
+
+<section>
+  <h2 id="title2">من أنا</h2>
+  <p id="text2">SALEN هو مشروع شخصي للتحفيز وبناء الذات.</p>
+</section>
+
+<section>
+  <h2 id="title3">المحتوى</h2>
+  <p id="text3">مقالات وأفكار تساعدك على التطور.</p>
+</section>
+
+<footer>
+  <p>© 2025 SALEN</p>
+</footer>
+
+<script>
+function setLang(lang) {
+  if (lang==='en'){
+    slogan.innerText="Build Yourself";
+    title1.innerText="Motivation"; text1.innerText="Start with yourself, don't wait for anyone.";
+    title2.innerText="About Me"; text2.innerText="SALEN is a personal self-development project.";
+    title3.innerText="Content"; text3.innerText="Articles and ideas to help you grow.";
+  } else {
+    slogan.innerText="إصنع نفسك بنفسك";
+    title1.innerText="التحفيز"; text1.innerText="ابدأ من نفسك، لا تنتظر أحدًا.";
+    title2.innerText="من أنا"; text2.innerText="SALEN هو مشروع شخصي للتحفيز وبناء الذات.";
+    title3.innerText="المحتوى"; text3.innerText="مقالات وأفكار تساعدك على التطور.";
+  }
+}
+</script>
+
+</body>
+                                                          </html>
